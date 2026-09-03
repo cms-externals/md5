@@ -79,6 +79,6 @@ namespace edm_md5 {
 
   /* Finish the message and return the digest. */
   void md5_finish(md5_state_t *pms, md5_byte_t digest[16]);
-} //namespace emd_md5
+} //namespace edm_md5
 
 #endif // EDM_MD5_H
